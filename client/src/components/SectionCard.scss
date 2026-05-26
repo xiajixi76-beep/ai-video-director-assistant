@@ -1,0 +1,23 @@
+.section-card {
+  padding: 30px;
+  margin-bottom: 26px;
+  border: 1px solid rgba(216, 181, 109, 0.22);
+  border-radius: 28px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.08), rgba(255, 255, 255, 0.03));
+  box-shadow: 0 22px 60px rgba(0, 0, 0, 0.28);
+}
+
+.section-title {
+  display: block;
+  margin-bottom: 18px;
+  color: #d8b56d;
+  font-size: 28px;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.section-body {
+  color: #eee8dc;
+  font-size: 28px;
+  line-height: 1.75;
+}

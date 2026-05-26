@@ -1,0 +1,125 @@
+.home-page {
+  min-height: 100vh;
+  padding: 92px 36px 48px;
+  background:
+    radial-gradient(circle at 20% 8%, rgba(216, 181, 109, 0.18), transparent 34%),
+    linear-gradient(180deg, #121018 0%, #07070a 72%);
+}
+
+.hero {
+  margin-bottom: 54px;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 18px;
+  color: #d8b56d;
+  font-size: 22px;
+  letter-spacing: 6px;
+}
+
+.title {
+  display: block;
+  color: #fff7ea;
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.subtitle {
+  display: block;
+  margin-top: 24px;
+  color: #9f9aa3;
+  font-size: 28px;
+  line-height: 1.55;
+}
+
+.model-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+  padding: 26px 28px;
+  border: 1px solid rgba(216, 181, 109, 0.22);
+  border-radius: 28px;
+  background: rgba(255, 255, 255, 0.065);
+}
+
+.model-label {
+  display: block;
+  color: #d8b56d;
+  font-size: 22px;
+  letter-spacing: 4px;
+}
+
+.model-value {
+  display: block;
+  margin-top: 10px;
+  color: #fff7ea;
+  font-size: 27px;
+}
+
+.model-action {
+  flex-shrink: 0;
+  padding: 14px 22px;
+  color: #14100a;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f5d58d, #b98535);
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.idea-input {
+  width: 100%;
+  min-height: 320px;
+  padding: 32px;
+  color: #f8efe1;
+  border: 1px solid rgba(216, 181, 109, 0.28);
+  border-radius: 32px;
+  background: rgba(255, 255, 255, 0.07);
+  font-size: 30px;
+  line-height: 1.6;
+}
+
+.idea-placeholder {
+  color: #5f5a66;
+}
+
+.generate-button {
+  margin-top: 36px;
+  height: 96px;
+  color: #14100a;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #f5d58d, #b98535);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 96px;
+}
+
+.generate-button[disabled] {
+  opacity: 0.72;
+}
+
+.loading-panel {
+  margin-top: 28px;
+  padding: 26px 28px;
+  border: 1px solid rgba(216, 181, 109, 0.2);
+  border-radius: 28px;
+  background: rgba(216, 181, 109, 0.08);
+}
+
+.loading-title {
+  display: block;
+  color: #f5d58d;
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.loading-text {
+  display: block;
+  margin-top: 10px;
+  color: #9f9aa3;
+  font-size: 24px;
+  line-height: 1.45;
+}
